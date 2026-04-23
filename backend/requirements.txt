@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg  # Driver para conectar Python con Postgres asíncronamente
+pydantic-settings
+alembic

@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: elias_user
+      POSTGRES_PASSWORD: mango_password
+      POSTGRES_DB: wallet_db
+    ports:
+      - "5432:5432" 
+
+  pgadmin:
+    image: dpage/pgadmin4
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@mango.com
+      PGADMIN_DEFAULT_PASWWORD: admin
+    ports:
+      - "8080:80" #Localhot:8080 -> Container:80

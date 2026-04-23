@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env
+.venv/
+venv/
+ENV/
+*.egg-info/
+*.egg
+
+# VSCode
+.vscode/
+
+# Alembic
+backend/migrations/versions/
+
+# Entornos y dependencias
+*.sqlite3
+*.db
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Otros
+*.swp
+*.swo
+
+# Node (por si hay frontend en el futuro)
+node_modules/
+
+# Archivos de configuración locales
+backend/.env
